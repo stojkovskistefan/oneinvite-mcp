@@ -23,18 +23,16 @@ claude mcp add --transport http one-invite https://oneinvite.io/mcp
 ### Claude.ai / ChatGPT / Cursor
 Add a remote MCP connector pointing to `https://oneinvite.io/mcp` and sign in with your OneInvite account via OAuth 2.1.
 
-## Tool Surface (17 Symmetric Tools · 100% Platform Parity)
+## Tool Surface (14 Symmetric Tools · 7 Read/Write Pairs · 100% Platform Parity)
 
 | Domain | Read Tool | Write Tool |
 | --- | --- | --- |
-| Events & Billing | `get_events` | `manage_event` |
-| Digital Invitations | `get_invitation` | `manage_invitation` |
+| Events, Collaborators & Billing | `get_event` | `manage_event` |
+| Digital Invitations, Gifts, Comments & Kids' Worlds | `get_invitation` | `manage_invitation` |
 | Guests & RSVPs (incl. time-slot capacity) | `get_guests` | `manage_guests` |
-| Gifts & Guestbook | — | `manage_gifts_and_comments` |
 | Seating Plans & Venues | `get_seating` | `manage_seating` |
 | Photos & AI Face Matching | `get_photos` | `manage_photos` |
 | CMYK Print Suites & Studio | `get_print_suite` | `manage_print_suite` |
-| Kids' Birthday Worlds | `get_kids_world` | `manage_kids_world` |
 | Account & API Tokens | `get_account` | `manage_account` |
 
 ## Links
